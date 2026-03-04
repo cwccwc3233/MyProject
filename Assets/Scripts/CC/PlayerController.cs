@@ -7,7 +7,8 @@ public class PlayerController : MonoBehaviour
     public CharacterController cc;
     public float speed;
     public float jumpHeight = 1.5f;
-    public float gravity = -9.81f;
+    public float gravity = -9.82f;
+    private int test = 4;
 
     private float verticalVel; // y 方向速度（m/s）
     // Start is called before the first frame update
@@ -45,6 +46,6 @@ public class PlayerController : MonoBehaviour
 
         // 6) 最终移动：一次 Move（也可拆成两次）
         cc.Move(horizontalDisplacement + verticalDisplacement);
-
+        
     }
 }
